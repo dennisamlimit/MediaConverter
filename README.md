@@ -22,3 +22,7 @@ Probier zum Einstieg **Bilder konvertieren** aus. Wähl ein Foto über den Datei
 Deine fertigen Dateien landen standardmäßig im Ordner `MediaConverter` unter **Musik**. Über **Einstellungen → Speicherort ändern** suchst du dir einen anderen Platz aus. Einstellungen, Verlauf und Zusatztools liegen unter `%LOCALAPPDATA%\MediaConverter`.
 
 Je nach Funktion holt sich die App FFmpeg und FFprobe, yt-dlp, Deno oder spotDL. Downloads kannst du mit **Strg+C** abbrechen. Angefangene Dateien können dabei im Zielordner liegen bleiben. Lade nur Inhalte herunter, für die du die Erlaubnis hast.
+
+## MediaConverter Studio
+
+Das Projekt darf kostenlos genutzt, verändert und weiterentwickelt verwendet werden.
